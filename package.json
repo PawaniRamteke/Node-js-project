@@ -1,0 +1,26 @@
+{
+  "name": "mynodejs_application",
+  "version": "1.0.0",
+  "description": "First node js application",
+  "keywords": [
+    ".shikuyaa.com"
+  ],
+  "homepage": "https://github.com/PawaniRamteke/fashionshop#readme",
+  "bugs": {
+    "url": "https://github.com/PawaniRamteke/fashionshop/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PawaniRamteke/fashionshop.git"
+  },
+  "license": "ISC",
+  "author": "pawani",
+  "type": "y",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
